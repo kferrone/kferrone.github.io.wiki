@@ -1,5 +1,3 @@
-# Components Collection
-
 Components are the backbone of VueJS. Each component provides a custom HTML tag to use in a View. From the top level of the project components are located under `./collections/_components/*`. Each component is a directory with the unique slug name of the component and three files with the same name but with the following extensions: `*.coffee`, `*.html`, `*.sass`. 
 
 ## Get Started
@@ -55,6 +53,20 @@ Make sure you know which mustache your using, Jekyll or Vue. They both use `{{ s
  {% endraw %}
  ```
  
+*Build*
+
+Content of components html file is generated into the header and wrapped in a `div` like so:
+
+```html
+<script type="text/x-template" id="my-widget">
+	<div class="my-widget">
+		<h3>{{ title }}</h3>
+		<p>{{ vuejsVar }}</p>
+		<slot></slot>
+	</div>
+</script
+```
+ 
 ## Functionality 
 
 use the Coffeescript template below for the components functionality:
@@ -76,6 +88,10 @@ Vue.component('my-widget',
             window.title
 )
 ```
+
+*Build*
+
+Built into `./assets/modules/index.js` and wrapped in an `IIFE`. 
  
 ## Styling
 
@@ -89,6 +105,10 @@ get ready to style with some sass
  .my-widget
  ```
  
+*Build*
+
+Built into `./assets/css/styles.scss`. 
+ 
 ## Implementation
  
  When you're ready to use your fancy new component, head over to some good spot to use it and you'll have a tag like so:
@@ -98,28 +118,3 @@ get ready to style with some sass
  	<p>Nested stuff</p>
  </my-widget>
  ```
-## Behind the Scenes
-
-Jekyll is building the files into three different places depending on the file type. 
-
-*Coffeescript:*
-
-Built into `./assets/modules/index.js` and wrapped in an `IIFE`. 
-
-*HTML*
-
-Content of components html file is generated into the header and wrapped in a `div` like so:
-
-```html
-<script type="text/x-template" id="my-widget">
-	<div class="my-widget">
-		<h3>{{ title }}</h3>
-		<p>{{ vuejsVar }}</p>
-		<slot></slot>
-	</div>
-</script
-```
-
-*SASS*
-
-Built into `./assets/css/styles.scss`. 

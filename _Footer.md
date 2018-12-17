@@ -1,1 +1,1 @@
-[Home](https://www.kellyferrone.com) * [GitHub](https://github.com/kferrone)
+[Home](https://www.kellyferrone.com) - [GitHub](https://github.com/kferrone)
