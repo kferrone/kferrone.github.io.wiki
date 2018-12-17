@@ -1,3 +1,3 @@
-[Theme](Theme)  
-
-[Support](Support)  
+ - [Theme](Theme)  
+ - [Support](Support)  
+ - [Components](Components)  
